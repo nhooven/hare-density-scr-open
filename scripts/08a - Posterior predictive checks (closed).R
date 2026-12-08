@@ -1,5 +1,5 @@
 # PROJECT: Open multi-session SCR
-# SCRIPT: 08 - Posterior predictive checks
+# SCRIPT: 08a - Posterior predictive checks (closed)
 # AUTHOR: Nate Hooven
 # EMAIL: nathan.d.hooven@gmail.com
 # BEGAN: 04 May 2026
